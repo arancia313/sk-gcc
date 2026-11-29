@@ -61,6 +61,7 @@ b_sb3:
 	$(Q)cp $(SKTARGET).sb3 $(A3PACK).psk
 	$(Q)cp $(A3PACK).psk $(PACKNAME)/$(A3PACK).psk
 	$(Q)cp $(SK)/lib/packcertificate.A3 $(PACKNAME)/$(PACKNAME).A3
+	$(Q)cp $(SK)/.json/rc.json $(PACKNAME)/rc.json
 	$(Q)cp $(SKTARGET).sb3 $(PACKNAME)/source.sb3
 b_pmp:
 # We need to tell SK-GCC what to do with your .pmp file (take it, encrypt it, pack it...).
@@ -68,6 +69,7 @@ b_pmp:
 	$(Q)cp $(SKTARGET).pmp $(A3PACK).psk
 	$(Q)cp $(A3PACK).psk $(PACKNAME)/$(A3PACK).psk
 	$(Q)cp $(SK)/lib/packcertificate.A3 $(PACKNAME)/$(PACKNAME).A3
+	$(Q)cp $(SK)/.json/rc.json $(PACKNAME)/rc.json
 	$(Q)cp $(SKTARGET).pmp $(PACKNAME)/source.pmp
 comp:
 	$(Q)zip -r $(PACKNAME).zip $(PACKNAME)

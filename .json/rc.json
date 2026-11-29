@@ -1,0 +1,9 @@
+{
+		"rc": [
+			{"rc":true},
+			{"pecete":true},
+			{"redeementry":false},
+			{"license":"sk-gcc"}
+		],
+	"build":"sk-gcc"
+}
