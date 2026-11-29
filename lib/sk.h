@@ -15,7 +15,7 @@ static inline void setService(void) {
 /*
     hint: Exactly like it does in SK-GCC Processor, if you need to setup a standard C file using SK-GCC,
     hint: acorn is way more advanced and contains more returning, but
-    hint: It wll slow down a little bit the printf procedure.
+    hint: It will slow down a little bit the printf procedure.
     hint: Use acorn only if you need to do textual GUIs.
     hint: You can use acornst like this:
     hint:
