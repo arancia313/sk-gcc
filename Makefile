@@ -14,3 +14,4 @@ radical:
 	$(Q)cp -r $(SK)/blash/blashmodules		$(HOME)/blash
 ripe:
 	$(Q)rm -rf $(SK)/blash/blashmodules/*.A3O
+	$(Q)rm -rf $(SK)/.json/directories.A3
