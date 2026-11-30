@@ -1,5 +1,6 @@
 if [ $USER == root ]; then
   mkdir -p /usr/local/sk-gcc
+  echo "mkconfig: Created local directory."
 else
   echo "sk-gcc-mkconfig: You must run this as root."
 fi
