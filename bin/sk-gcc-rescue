@@ -17,7 +17,7 @@ read -p "sk-gcc-rescue> " userInput
   fi
 
   if [ "$userInput" = reinstall ]; then
-    sk-gcc-rm
+    $SKGCC/bin/sk-gcc-rm
     cd $HOME/A3
     git clone --recurse-submodules https://github.com/arancia313/sk-gcc.git
     echo "Reinstalling complete."
