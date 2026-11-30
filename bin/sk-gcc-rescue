@@ -20,6 +20,12 @@ read -p "sk-gcc-rescue> " userInput
     $SKGCC/bin/sk-gcc-rm
     cd $HOME/A3
     git clone --recurse-submodules https://github.com/arancia313/sk-gcc.git
-    echo "Reinstalling complete."
+    echo "sk-gcc: Reinstalling complete."
+  fi
+
+  if [ "$userInput" = rmcreat ]; then
+    echo "sk-gcc: Deleting backup directory.."
+    sudo rm -rf /usr/local/sk-gcc/recovery
+    echo "sk-gcc: Done."
   fi
 done
