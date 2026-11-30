@@ -1,0 +1,4 @@
+echo "Setting POST to /usr/local/sk-gcc/recovery/"
+sudo chmod 777 /usr/local/sk-gcc/recovery/
+clear
+sudo /usr/local/sk-gcc/recovery/rescue
