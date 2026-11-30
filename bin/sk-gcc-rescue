@@ -1,0 +1,18 @@
+echo "sk-gcc: Entering rescue mode..."
+while true; do
+read -p "sk-gcc-rescue> " userInput
+  if [ "$userInput" = exit ]; then
+    echo "sk-gcc-rescue: Exiting..."
+    break
+  fi
+
+  if [ "$userInput" = clear ]; then
+    clear
+    read -p "sk-gcc-rescue> " userInput
+  fi
+
+  if [ "$userInput" = creat ]; then
+    sudo cp $SKGCC/bin/sk-gcc-rescue /usr/local/sk-gcc/recovery/rescue
+    echo "sk-gcc: Done."
+  fi
+done
