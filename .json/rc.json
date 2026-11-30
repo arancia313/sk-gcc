@@ -1,6 +1,8 @@
 {
 		"include": [
-			{"setup":true}
+			{"setup":true},
+			{"peceteN36640":true},
+			{"wime":true}
 		],
 		"rc": [
 			{"rc":true},
@@ -11,7 +13,7 @@
 			{"blow":false}
 		],
 		"custom": [
-			{}
+			{"setup":true}
 		],
 	"build":"sk-gcc"
 }
