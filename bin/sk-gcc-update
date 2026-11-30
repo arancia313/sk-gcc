@@ -1,5 +1,4 @@
 cd $SKGCC
-chmod 777 $SKGCC/bin/*
 echo "sk-gcc: Verifying if there are updates."
 git reset --hard HEAD
 git clean -fd

@@ -1,0 +1,3 @@
+echo "sk-gcc: Modifying SK-GCC permissions to match structures."
+chmod 777 $SKGCC/bin/*
+echo "sk-gcc: Done."
