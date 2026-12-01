@@ -46,7 +46,7 @@ read -p "sk-gcc-rescue> " userInput
     echo "sk-gcc: Restoring SK-GCC..."
     sk-gcc-rm
     sudo cp -r /usr/local/sk-gcc/recovery/backup $SKGCC
-    chown -R $USER:$USER $SKGCC
+    sudo chown -R $USER:$USER $SKGCC
     echo "sk-gcc: Done."
   fi
 done
