@@ -1,6 +1,10 @@
 echo "sk-gcc: Entering rescue mode..."
 while true; do
 read -p "sk-gcc-rescue> " userInput
+  if [ "$userInput" = "" ]; then
+    echo "sk-gcc: No input."
+  fi
+
   if [ "$userInput" = exit ]; then
     echo "sk-gcc-rescue: Exiting..."
     break
@@ -26,6 +30,13 @@ read -p "sk-gcc-rescue> " userInput
   if [ "$userInput" = rmcreat ]; then
     echo "sk-gcc: Deleting backup directory.."
     sudo rm -rf /usr/local/sk-gcc/recovery
+    echo "sk-gcc: Done."
+  fi
+
+  if [ "$userInput" = backup ]; then
+    echo "sk-gcc: Copying sk-gcc toolchain on backup directory..."
+    echo "sk-gcc: This operation uses sudo, insert your $USER password if requested."
+    sudo cp -r $HOME/A3/sk-gcc /usr/local/sk-gcc/recovery/backup
     echo "sk-gcc: Done."
   fi
 done
