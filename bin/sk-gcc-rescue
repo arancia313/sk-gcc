@@ -12,7 +12,6 @@ read -p "sk-gcc-rescue> " userInput
 
   if [ "$userInput" = clear ]; then
     clear
-    read -p "sk-gcc-rescue> " userInput
   fi
 
   if [ "$userInput" = creat ]; then
@@ -27,16 +26,26 @@ read -p "sk-gcc-rescue> " userInput
     echo "sk-gcc: Reinstalling complete."
   fi
 
+  # Removes the entire directory
   if [ "$userInput" = rmcreat ]; then
     echo "sk-gcc: Deleting backup directory.."
     sudo rm -rf /usr/local/sk-gcc/recovery
     echo "sk-gcc: Done."
   fi
 
+  # Copies the entire SK-GCC toolchain on the backup directory.
   if [ "$userInput" = backup ]; then
     echo "sk-gcc: Copying sk-gcc toolchain on backup directory..."
     echo "sk-gcc: This operation uses sudo, insert your $USER password if requested."
     sudo cp -r $HOME/A3/sk-gcc /usr/local/sk-gcc/recovery/backup
+    echo "sk-gcc: Done."
+  fi
+
+  # Restores the entire SK-GCC toolchain to a last known good copy of it in time.
+  if [ "$userInput" = backupImport ]; then
+    echo "sk-gcc: Restoring SK-GCC..."
+    sk-gcc-rm
+    sudo cp -r /usr/local/sk-gcc/recovery/backup $SKGCC
     echo "sk-gcc: Done."
   fi
 done
