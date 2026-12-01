@@ -44,7 +44,7 @@ read -p "sk-gcc-rescue> " userInput
   # Restores the entire SK-GCC toolchain to a last known good copy of it in time.
   if [ "$userInput" = backupImport ]; then
     echo "sk-gcc: Restoring SK-GCC..."
-    sk-gcc-rm
+    sudo rm -rf $SKGCC
     sudo cp -r /usr/local/sk-gcc/recovery/backup $SKGCC
     sudo chown -R $USER:$USER $SKGCC
     echo "sk-gcc: Done."
