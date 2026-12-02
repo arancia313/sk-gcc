@@ -10,7 +10,9 @@
 			{"redeementry":false},
 			{"license":"sk-gcc"},
 			{"wisyscall":false},
-			{"blow":false}
+			{"blow":false},
+			{"blow.wipacksys":777},
+			{"blow.wisyscall":777}
 		],
 		"custom": [
 			{"setup":true}
